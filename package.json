@@ -4,12 +4,12 @@
     "@commitlint/cli": "^17.0.2",
     "@commitlint/config-conventional": "^17.0.3",
     "conventional-changelog-conventionalcommits": "^5.0.0",
-    "gradle-semantic-release-plugin": "1.7.3",
+    "gradle-semantic-release-plugin": "1.10.3",
     "husky": "^8.0.1",
     "lint-staged": "^13.0.3",
     "pinst": "^3.0.0",
     "prettier": "^2.7.1",
-    "semantic-release": "19.0.3"
+    "semantic-release": "25.0.3"
   },
   "scripts": {
     "prepare": "husky install"
